@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Ativos da Rede</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+    <main class="noc">
+        <header class="topbar">
+            <div>
+                <h1>Ativos da Rede</h1>
+                <p>Inventário inteligente dos ativos descobertos pela Central</p>
+            </div>
+
+            <a class="back-link" href="/">Voltar ao Dashboard</a>
+        </header>
+
+        <section class="grid">
+            <div class="widget">
+                <span>Ativos conhecidos</span>
+                <strong id="total-assets">0</strong>
+                <small>Total salvo no banco</small>
+            </div>
+
+            <div class="widget">
+                <span>Online</span>
+                <strong id="online-assets">0</strong>
+                <small>Ativos respondendo</small>
+            </div>
+
+            <div class="widget">
+                <span>Offline</span>
+                <strong id="offline-assets">0</strong>
+                <small>Ativos sem resposta</small>
+            </div>
+
+            <div class="widget">
+                <span>Gateway</span>
+                <strong id="gateway-assets">0</strong>
+                <small>Roteadores principais</small>
+            </div>
+        </section>
+
+        <section class="panel">
+            <h2>Inventário</h2>
+
+            <table class="assets-table">
+                <thead>
+                    <tr>
+                        <th>Nome</th>
+                        <th>IP</th>
+                        <th>MAC</th>
+                        <th>Fabricante</th>
+                        <th>Status</th>
+                        <th>Tipo</th>
+                        <th>Origem</th>
+                        <th>Último visto</th>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
+                <tbody id="assets-list">
+                    <tr>
+                        <td colspan="9">Carregando ativos...</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <script src="/static/js/assets.js"></script>
+</body>
+</html>

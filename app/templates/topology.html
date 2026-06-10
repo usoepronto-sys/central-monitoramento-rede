@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Topologia da Rede</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+    <main class="noc">
+        <header class="topbar">
+            <div>
+                <h1>Topologia da Rede</h1>
+                <p>Mapa gráfico, segmentos e ativos classificados automaticamente</p>
+            </div>
+
+            <a class="back-link" href="/">Voltar ao Dashboard</a>
+        </header>
+
+        <section class="grid">
+            <div class="widget">
+                <span>Ativos</span>
+                <strong id="topology-assets">0</strong>
+                <small>Total descoberto</small>
+            </div>
+
+            <div class="widget">
+                <span>Gateways</span>
+                <strong id="topology-gateways">0</strong>
+                <small>Equipamentos de borda</small>
+            </div>
+
+            <div class="widget">
+                <span>Segmentos</span>
+                <strong id="topology-segments">0</strong>
+                <small>Redes detectadas</small>
+            </div>
+        </section>
+
+        <section class="panel">
+            <h2>Mapa Gráfico</h2>
+
+            <div id="topology-graph" class="network-map">
+                <p class="empty-state">Carregando mapa...</p>
+            </div>
+        </section>
+
+        <section class="panel topology-panel-spacing">
+            <h2>Segmentos Detectados</h2>
+
+            <div id="topology-list" class="topology-list">
+                <p class="empty-state">Carregando segmentos...</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="/static/js/topology.js"></script>
+</body>
+</html>

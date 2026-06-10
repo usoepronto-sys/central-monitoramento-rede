@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Alertas da Rede</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+    <main class="noc">
+        <header class="topbar">
+            <div>
+                <h1>Alertas da Rede</h1>
+                <p>Alertas abertos e resolvidos gerados pela Central</p>
+            </div>
+
+            <a class="back-link" href="/">Voltar ao Dashboard</a>
+        </header>
+
+        <section class="panel">
+            <div class="panel-header">
+                <h2>Alertas</h2>
+
+                <button class="asset-button" onclick="criarAlertaTeste()">
+                    Criar Alerta Teste
+                </button>
+            </div>
+
+            <div id="alerts-list" class="timeline">
+                <p>Carregando alertas...</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="/static/js/alerts.js"></script>
+</body>
+</html>

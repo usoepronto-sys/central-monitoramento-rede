@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Central de Monitoramento de Rede</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+    <main class="noc">
+
+        <header class="topbar">
+            <div>
+                <h1>Central de Monitoramento de Rede</h1>
+                <p>NOC local para monitoramento, inventário, tráfego e alertas</p>
+            </div>
+
+            <div class="status-badge">
+                <span class="status-dot"></span>
+                Sistema online
+            </div>
+        </header>
+
+        <section class="grid">
+
+            <div class="widget">
+                <span>Estado da Rede</span>
+                <strong id="network-status">Carregando...</strong>
+                <small>Monitoramento ativo</small>
+            </div>
+
+            <div class="widget">
+                <span>Gateway</span>
+                <strong id="gateway">Carregando...</strong>
+                <small>Roteador principal</small>
+            </div>
+
+            <a class="widget" href="/ativos">
+                <span>Ativos Online</span>
+                <strong id="devices-online">0</strong>
+                <small id="known-assets">0 ativos conhecidos</small>
+            </a>
+
+            <a class="widget" href="/alertas">
+                <span>Alertas Abertos</span>
+                <strong id="alerts-count">0</strong>
+                <small>Ver alertas da rede</small>
+            </a>
+
+            <a class="widget" href="/eventos">
+                <span>Último Evento</span>
+                <strong id="last-event">--</strong>
+                <small id="last-event-time">Sem eventos</small>
+            </a>
+
+            <div class="widget">
+                <span>Scheduler</span>
+                <strong id="scheduler-status">--</strong>
+                <small id="last-discovery">Aguardando descoberta</small>
+            </div>
+
+            <div class="widget">
+                <span>Tráfego Atual</span>
+                <strong id="traffic-now">0 B/s</strong>
+                <small>Monitor de banda futuro</small>
+            </div>
+
+            <a class="widget" href="/topologia">
+                <span>Topologia</span>
+                <strong id="topology-status">Ativa</strong>
+                <small>Clique para visualizar o mapa da rede</small>
+            </a>
+
+        </section>
+
+        <section class="panel">
+            <h2>Visão Geral</h2>
+            <p id="overview-text">
+                Carregando visão geral da Central...
+            </p>
+        </section>
+
+    </main>
+
+    <script src="/static/js/dashboard.js"></script>
+</body>
+</html>

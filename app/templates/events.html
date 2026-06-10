@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Eventos da Rede</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+    <main class="noc">
+        <header class="topbar">
+            <div>
+                <h1>Eventos da Rede</h1>
+                <p>Linha do tempo dos acontecimentos registrados pela Central</p>
+            </div>
+
+            <a class="back-link" href="/">Voltar ao Dashboard</a>
+        </header>
+
+        <section class="panel">
+            <div class="panel-header">
+                <h2>Timeline</h2>
+
+                <button class="asset-button" onclick="criarEventoTeste()">
+                    Criar Evento Teste
+                </button>
+            </div>
+
+            <div id="events-list" class="timeline">
+                <p>Carregando eventos...</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="/static/js/events.js"></script>
+</body>
+</html>
