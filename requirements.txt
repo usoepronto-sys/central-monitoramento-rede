@@ -5,3 +5,5 @@ python-dotenv
 sqlalchemy
 psutil
 requests
+pysnmp==4.4.12
+pyasn1==0.4.8

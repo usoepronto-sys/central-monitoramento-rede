@@ -1,7 +1,7 @@
 from fastapi import FastAPI
 from fastapi.staticfiles import StaticFiles
 
-from app.core.config import APP_NAME, APP_VERSION
+from app.core.config import APP_NAME, APP_VERSION, RUN_SCHEDULER
 from app.core.database import create_database
 
 from app.modules.dashboard.route import router as dashboard_router
@@ -12,8 +12,8 @@ from app.modules.scheduler.route import router as scheduler_router
 from app.modules.events.route import router as events_router
 from app.modules.alerts.route import router as alerts_router
 from app.modules.traffic.route import router as traffic_router
-from app.modules.scheduler.service import start_scheduler
 from app.modules.topology.route import router as topology_router
+from app.modules.scheduler.service import start_scheduler
 
 app = FastAPI(
     title=APP_NAME,
@@ -30,7 +30,9 @@ app.mount(
 @app.on_event("startup")
 def startup_event():
     create_database()
-    start_scheduler()
+
+    if RUN_SCHEDULER:
+        start_scheduler()
 
 
 app.include_router(dashboard_router)
